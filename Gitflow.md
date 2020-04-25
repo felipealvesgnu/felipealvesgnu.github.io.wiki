@@ -38,8 +38,7 @@
   </tbody>
 </table>
 
-![git-flow](uploads/3c047472a7dbad02b705a282ad28a8ba/git-flow.png)
-
+![](uploads/git-flow.png)
 
 # Feature Branches 
 
