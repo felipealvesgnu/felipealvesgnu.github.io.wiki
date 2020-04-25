@@ -38,8 +38,7 @@
   </tbody>
 </table>
 
-![gitflow](wiki/uploads/git-flow.png)
-
+![flow](https://github.com/felipealvesgnu/felipealvesgnu.github.io/blob/master/uploads/git-flow.png)
 
 # Feature Branches 
 
